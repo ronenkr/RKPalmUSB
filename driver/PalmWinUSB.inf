@@ -36,6 +36,9 @@ PnpLockdown = 1
 %PalmGeneric.DeviceDesc% = WinUSB_Install, USB\VID_0830&PID_0050
 %PalmGeneric.DeviceDesc% = WinUSB_Install, USB\VID_0830&PID_0040
 
+;Sony CLIE PEG-SJ20
+%PalmGeneric.DeviceDesc% = WinUSB_Install, USB\VID_054C&PID_0066&REV_0100
+
 [WinUSB_Install.NT]
 Include = winusb.inf
 Needs   = WINUSB.NT
